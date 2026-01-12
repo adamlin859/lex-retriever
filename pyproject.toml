@@ -1,0 +1,24 @@
+[project]
+name = "lex-retriever"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "adamlin859", email = "adam.lin@columbia.edu" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=1.4.0",
+    "datasets==2.19.0",
+    "langchain>=1.2.3",
+    "langchain-chroma>=1.1.0",
+    "langchain-community>=0.4.1",
+    "langchain-openai>=1.1.7",
+    "pdfplumber>=0.11.9",
+    "python-dotenv>=1.2.1",
+    "rank-bm25>=0.2.2",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

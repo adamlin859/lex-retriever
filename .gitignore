@@ -1,0 +1,16 @@
+# General
+.env
+.venv/
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/
+*.log
+*.pyc
+
+# Local/Temporary Scripts
+check_import.py
+
+# Data - Ignore generated/processed data, keep raw source if needed
+data/chroma_db/
+data/processed/
+# process output files
